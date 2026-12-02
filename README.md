@@ -1,6 +1,6 @@
 # symfony-monitoring-ds
 
-Version: 2.0.10
+Version: 2.0.11
 
 Design-system screens of symfony-monitoring: the incidents and their decisions, the heartbeats
 
