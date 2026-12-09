@@ -1,7 +1,5 @@
-// The monitoring screen: a card of incidents — their filter, their markers,
-// their pages — and a card of heartbeats.
-@use '@wexample/symfony-design-system/css/shapes/block';
-@use '@wexample/symfony-design-system/css/shapes/stack';
+// The monitoring screen: the incidents — their filter, their markers, their
+// pages — and the heartbeats, each a table standing on the page.
 @use '@wexample/symfony-design-system/components/marker/marker';
 @use '@wexample/symfony-design-system/components/date-display/date-display';
 @use '@wexample/symfony-design-system/components/data-table/data-table';
