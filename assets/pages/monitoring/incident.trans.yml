@@ -46,3 +46,528 @@ fr:
     acknowledge: Prendre en compte
     resolve: Résoudre
     ignore: Ignorer
+
+zh:
+  page_title: 事件
+  page_icon: 'ph:bold/warning-octagon'
+  back: 所有事件
+  property:
+    status: 状态
+    severity: 严重性
+    source: 来源
+    code: 代码
+    message: 消息
+    context: 上下文
+    occurrences: 发生次数
+    reopenings: 重开次数
+    first_seen: 首次看到
+    last_seen: 最后一次看到
+    status_changed: 状态已更改
+    status_changed_by: 由
+    note: 备注
+  decide:
+    title: 决定
+    note: 备注
+    acknowledge: 确认
+    resolve: 解决
+    ignore: 忽略
+
+ar:
+  page_title: حادثة
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'جميع الحوادث'
+  property:
+    status: الحالة
+    severity: الخطورة
+    source: المصدر
+    code: الرمز
+    message: الرسالة
+    context: السياق
+    occurrences: الحالات
+    reopenings: العودة
+    first_seen: 'رؤيته للمرة الأولى'
+    last_seen: 'رؤيته للمرة الأخيرة'
+    status_changed: 'تغيير الحالة'
+    status_changed_by: بواسطة
+    note: ملاحظة
+  decide:
+    title: 'اتخاذ قرار'
+    note: ملاحظة
+    acknowledge: 'أخذ بعين الاعتبار'
+    resolve: حل
+    ignore: تجاهل
+
+hi:
+  page_title: घटना
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'सभी घटनाएँ'
+  property:
+    status: स्थिति
+    severity: गंभीरता
+    source: स्रोत
+    code: कोड
+    message: संदेश
+    context: संदर्भ
+    occurrences: घटनाएँ
+    reopenings: 'पुनः खोलना'
+    first_seen: 'पहली बार देखा गया'
+    last_seen: 'आखिरी बार देखा गया'
+    status_changed: 'स्थिति बदल गई'
+    status_changed_by: द्वारा
+    note: नोट
+  decide:
+    title: 'निर्णय लें'
+    note: नोट
+    acknowledge: 'गौर करें'
+    resolve: 'हल करें'
+    ignore: 'अनदेखा करें'
+
+he:
+  page_title: אירוע
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'כל האירועים'
+  property:
+    status: סטטוס
+    severity: חומרה
+    source: מקור
+    code: קוד
+    message: הודעה
+    context: הקשר
+    occurrences: מקרים
+    reopenings: חזרות
+    first_seen: 'נראה בפעם הראשונה'
+    last_seen: 'נראה בפעם האחרונה'
+    status_changed: 'הסטטוס שונה'
+    status_changed_by: 'על ידי'
+    note: הערה
+  decide:
+    title: להחליט
+    note: הערה
+    acknowledge: להכיר
+    resolve: לפתור
+    ignore: ' להתעלם'
+
+fa:
+  page_title: حادثه
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'تمام حوادث'
+  property:
+    status: وضعیت
+    severity: شدت
+    source: منبع
+    code: کد
+    message: پیام
+    context: زمینه
+    occurrences: موارد
+    reopenings: بازگشت‌ها
+    first_seen: 'اولین بار مشاهده شد'
+    last_seen: 'آخرین بار مشاهده شد'
+    status_changed: 'وضعیت تغییر کرد'
+    status_changed_by: توسط
+    note: یادداشت
+  decide:
+    title: تصمیم‌گیری
+    note: یادداشت
+    acknowledge: 'در نظر گرفتن'
+    resolve: 'حل کردن'
+    ignore: 'نادیده گرفتن'
+
+ur:
+  page_title: واقعہ
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'تمام واقعات'
+  property:
+    status: حالت
+    severity: شدت
+    source: ماخذ
+    code: کوڈ
+    message: پیغام
+    context: سیاق
+    occurrences: واقعات
+    reopenings: 'دوبارہ کھولنے'
+    first_seen: 'پہلی بار دیکھا گیا'
+    last_seen: 'آخری بار دیکھا گیا'
+    status_changed: 'حالت تبدیل ہوئی'
+    status_changed_by: 'کی طرف سے'
+    note: نوٹ
+  decide:
+    title: 'فیصلہ کریں'
+    note: نوٹ
+    acknowledge: 'نوٹس لینا'
+    resolve: 'حل کریں'
+    ignore: 'نظر انداز کریں'
+
+ja:
+  page_title: インシデント
+  page_icon: 'ph:bold/warning-octagon'
+  back: すべてのインシデント
+  property:
+    status: ステータス
+    severity: 重大度
+    source: ソース
+    code: コード
+    message: メッセージ
+    context: コンテキスト
+    occurrences: 発生回数
+    reopenings: 再オープン
+    first_seen: 最初に見た日
+    last_seen: 最後に見た日
+    status_changed: ステータス変更
+    status_changed_by: 変更者
+    note: ノート
+  decide:
+    title: 決定
+    note: ノート
+    acknowledge: 承認する
+    resolve: 解決する
+    ignore: 無視する
+
+ko:
+  page_title: 사건
+  page_icon: 'ph:bold/warning-octagon'
+  back: '모든 사건'
+  property:
+    status: 상태
+    severity: 심각도
+    source: 출처
+    code: 코드
+    message: 메시지
+    context: 맥락
+    occurrences: 발생
+    reopenings: 재개
+    first_seen: '처음 본 날짜'
+    last_seen: '마지막으로 본 날짜'
+    status_changed: '상태 변경'
+    status_changed_by: 변경자
+    note: 노트
+  decide:
+    title: 결정하기
+    note: 노트
+    acknowledge: 인정하기
+    resolve: 해결하기
+    ignore: 무시하기
+
+bn:
+  page_title: ঘটনা
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'সব ঘটনা'
+  property:
+    status: স্থিতি
+    severity: গুরুত্ব
+    source: স्रोत
+    code: কোড
+    message: বার্তা
+    context: প্রেক্ষাপট
+    occurrences: ঘটনাগুলি
+    reopenings: 'পুনরায় খোলা'
+    first_seen: 'প্রথমবার দেখা গেছে'
+    last_seen: 'শেষবার দেখা গেছে'
+    status_changed: 'স্থিতি পরিবর্তিত হয়েছে'
+    status_changed_by: দ্বারা
+    note: নোট
+  decide:
+    title: 'নির্ণয় করা'
+    note: নোট
+    acknowledge: 'গণ্য করা'
+    resolve: 'সমাধান করা'
+    ignore: 'উপেক্ষা করা'
+
+th:
+  page_title: เหตุการณ์
+  page_icon: 'ph:bold/warning-octagon'
+  back: เหตุการณ์ทั้งหมด
+  property:
+    status: สถานะ
+    severity: ระดับความรุนแรง
+    source: แหล่งที่มา
+    code: รหัส
+    message: ข้อความ
+    context: บริบท
+    occurrences: เหตุการณ์ที่เกิดขึ้น
+    reopenings: การกลับมา
+    first_seen: เห็นครั้งแรกเมื่อ
+    last_seen: เห็นครั้งสุดท้ายเมื่อ
+    status_changed: สถานะเปลี่ยนแปลง
+    status_changed_by: โดย
+    note: หมายเหตุ
+  decide:
+    title: ตัดสินใจ
+    note: หมายเหตุ
+    acknowledge: รับทราบ
+    resolve: แก้ไข
+    ignore: ละเลย
+
+de:
+  page_title: Vorfall
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Alle Vorfälle'
+  property:
+    status: Status
+    severity: Schweregrad
+    source: Quelle
+    code: Code
+    message: Nachricht
+    context: Kontext
+    occurrences: Vorkommen
+    reopenings: Rückmeldungen
+    first_seen: 'Erstmals gesehen am'
+    last_seen: 'Zuletzt gesehen am'
+    status_changed: 'Status geändert'
+    status_changed_by: Von
+    note: Hinweis
+  decide:
+    title: Entscheiden
+    note: Hinweis
+    acknowledge: 'Zur Kenntnis nehmen'
+    resolve: Lösen
+    ignore: Ignorieren
+
+fi:
+  page_title: Tapahtuma
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Kaikki tapahtumat'
+  property:
+    status: Tila
+    severity: Vakavuus
+    source: Lähde
+    code: Koodi
+    message: Viesti
+    context: Konteksti
+    occurrences: Ilmoitukset
+    reopenings: Palautukset
+    first_seen: 'Ensimmäisen kerran nähty'
+    last_seen: 'Viimeksi nähty'
+    status_changed: 'Tila muuttunut'
+    status_changed_by: Muuttanut
+    note: Huomautus
+  decide:
+    title: Päätä
+    note: Huomautus
+    acknowledge: Tunnustaa
+    resolve: Ratkaista
+    ignore: Ohittaa
+
+ru:
+  page_title: Инцидент
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Все инциденты'
+  property:
+    status: Статус
+    severity: Серьезность
+    source: Источник
+    code: Код
+    message: Сообщение
+    context: Контекст
+    occurrences: Случаи
+    reopenings: Возвраты
+    first_seen: 'Видели в первый раз'
+    last_seen: 'Видели в последний раз'
+    status_changed: 'Статус изменен'
+    status_changed_by: Кем
+    note: Заметка
+  decide:
+    title: Решить
+    note: Заметка
+    acknowledge: 'Принять к сведению'
+    resolve: Разрешить
+    ignore: Игнорировать
+
+pl:
+  page_title: Incydent
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Wszystkie incydenty'
+  property:
+    status: Status
+    severity: Poważność
+    source: Źródło
+    code: Kod
+    message: Wiadomość
+    context: Kontekst
+    occurrences: Wystąpienia
+    reopenings: Powroty
+    first_seen: 'Pierwszy raz widziano'
+    last_seen: 'Ostatni raz widziano'
+    status_changed: 'Status zmieniony'
+    status_changed_by: Przez
+    note: Notatka
+  decide:
+    title: Decydować
+    note: Notatka
+    acknowledge: Potwierdzić
+    resolve: Rozwiązać
+    ignore: Ignorować
+
+es:
+  page_title: Incidente
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Todos los incidentes'
+  property:
+    status: Estado
+    severity: Gravedad
+    source: Fuente
+    code: Código
+    message: Mensaje
+    context: Contexto
+    occurrences: Ocurrencias
+    reopenings: Reaperturas
+    first_seen: 'Visto por primera vez'
+    last_seen: 'Visto por última vez'
+    status_changed: 'Estado cambiado'
+    status_changed_by: Por
+    note: Nota
+  decide:
+    title: Decidir
+    note: Nota
+    acknowledge: Reconocer
+    resolve: Resolver
+    ignore: Ignorar
+
+it:
+  page_title: Incidente
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Tutti gli incidenti'
+  property:
+    status: Stato
+    severity: Gravità
+    source: Fonte
+    code: Codice
+    message: Messaggio
+    context: Contesto
+    occurrences: Occorrenze
+    reopenings: Riaperture
+    first_seen: 'Visto per la prima volta'
+    last_seen: "Visto per l'ultima volta"
+    status_changed: 'Stato cambiato'
+    status_changed_by: Da
+    note: Nota
+  decide:
+    title: Decidere
+    note: Nota
+    acknowledge: 'Prendere atto'
+    resolve: Risolvere
+    ignore: Ignora
+
+pt_BR:
+  page_title: Incidente
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Todos os incidentes'
+  property:
+    status: Status
+    severity: Gravidade
+    source: Fonte
+    code: Código
+    message: Mensagem
+    context: Contexto
+    occurrences: Ocorrências
+    reopenings: Retornos
+    first_seen: 'Visto pela primeira vez'
+    last_seen: 'Visto pela última vez'
+    status_changed: 'Status alterado'
+    status_changed_by: Por
+    note: Nota
+  decide:
+    title: Decidir
+    note: Nota
+    acknowledge: Reconhecer
+    resolve: Resolver
+    ignore: Ignorar
+
+tr:
+  page_title: Olay
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Tüm olaylar'
+  property:
+    status: Durum
+    severity: Şiddet
+    source: Kaynak
+    code: Kod
+    message: Mesaj
+    context: Bağlam
+    occurrences: 'Görülme Sayısı'
+    reopenings: 'Yeniden Açmalar'
+    first_seen: 'İlk Görülme Zamanı'
+    last_seen: 'Son Görülme Zamanı'
+    status_changed: 'Durum Değişti'
+    status_changed_by: Tarafından
+    note: Not
+  decide:
+    title: 'Karar Ver'
+    note: Not
+    acknowledge: 'Kabul Et'
+    resolve: Çöz
+    ignore: 'Göz Ardı Et'
+
+vi:
+  page_title: 'Sự cố'
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Tất cả các sự cố'
+  property:
+    status: 'Trạng thái'
+    severity: 'Mức độ nghiêm trọng'
+    source: Nguồn
+    code: Mã
+    message: 'Tin nhắn'
+    context: 'Ngữ cảnh'
+    occurrences: 'Sự xuất hiện'
+    reopenings: 'Quay lại'
+    first_seen: 'Đã thấy lần đầu'
+    last_seen: 'Đã thấy lần cuối'
+    status_changed: 'Trạng thái đã thay đổi'
+    status_changed_by: Bởi
+    note: 'Ghi chú'
+  decide:
+    title: 'Quyết định'
+    note: 'Ghi chú'
+    acknowledge: 'Xác nhận'
+    resolve: 'Giải quyết'
+    ignore: 'Bỏ qua'
+
+id:
+  page_title: Insiden
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Semua insiden'
+  property:
+    status: Status
+    severity: 'Tingkat keparahan'
+    source: Sumber
+    code: Kode
+    message: Pesan
+    context: Konteks
+    occurrences: Kejadian
+    reopenings: 'Pembukaan kembali'
+    first_seen: 'Pertama kali dilihat'
+    last_seen: 'Terakhir dilihat'
+    status_changed: 'Status diubah'
+    status_changed_by: Oleh
+    note: Catatan
+  decide:
+    title: Menentukan
+    note: Catatan
+    acknowledge: Mengakui
+    resolve: Menyelesaikan
+    ignore: Mengabaikan
+
+nl:
+  page_title: Incident
+  page_icon: 'ph:bold/warning-octagon'
+  back: 'Alle incidenten'
+  property:
+    status: Status
+    severity: Ernst
+    source: Bron
+    code: Code
+    message: Bericht
+    context: Context
+    occurrences: Voorvallen
+    reopenings: Heropeningen
+    first_seen: 'Eerste keer gezien'
+    last_seen: 'Laatste keer gezien'
+    status_changed: 'Status gewijzigd'
+    status_changed_by: Door
+    note: Opmerking
+  decide:
+    title: Beslissen
+    note: Opmerking
+    acknowledge: Erkennen
+    resolve: Oplossen
+    ignore: Negeren

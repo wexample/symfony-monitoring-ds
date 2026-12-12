@@ -1,0 +1,4580 @@
+{
+    "common/monitoring.ar.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.bn.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.de.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.es.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.fa.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.fi.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.he.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.hi.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.id.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.it.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.ja.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.ko.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.nl.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.pl.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.pt_BR.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.ru.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.th.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.tr.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.ur.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.vi.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "common/monitoring.zh.yml": {
+        "severity.error": {
+            "hash": "e68833cc8604c42d34eeaad9cdc28566",
+            "engine": "syrtis"
+        },
+        "severity.info": {
+            "hash": "4669c17516b172c30da78095e695d38a",
+            "engine": "syrtis"
+        },
+        "severity.warning": {
+            "hash": "ad518e946ddb2ec6e01df26dfc3b48b4",
+            "engine": "syrtis"
+        },
+        "source.heartbeat": {
+            "hash": "83c23fe38b981c382c7767d4c11c1c9a",
+            "engine": "syrtis"
+        },
+        "source.remote": {
+            "hash": "c1eae30f70beaf0b25967edcda5f956f",
+            "engine": "syrtis"
+        },
+        "status.acknowledged": {
+            "hash": "e9a40111789bfc9a5651f48f43c9a71c",
+            "engine": "syrtis"
+        },
+        "status.ignored": {
+            "hash": "130a0a88be18e445717364eb60d95716",
+            "engine": "syrtis"
+        },
+        "status.open": {
+            "hash": "4bfd88a3d7ced1efe4c197507963c857",
+            "engine": "syrtis"
+        },
+        "status.resolved": {
+            "hash": "ffc45a204c6b9322d0f99b595bcfd64b",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.ar.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.bn.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.de.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.es.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.fa.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.fi.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.he.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.hi.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.id.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.it.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.ja.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.ko.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.nl.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.pl.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.pt_BR.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.ru.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.th.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.tr.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.ur.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.vi.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/incident.zh.yml": {
+        "back": {
+            "hash": "e4d640cd545a3d38ad2fea14afe0c244",
+            "engine": "syrtis"
+        },
+        "decide.acknowledge": {
+            "hash": "1dcbd4409e60615189b6cc3bae596933",
+            "engine": "syrtis"
+        },
+        "decide.ignore": {
+            "hash": "9c4e7896c226be97335d311c2a75eba6",
+            "engine": "syrtis"
+        },
+        "decide.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "decide.resolve": {
+            "hash": "66a3dcf57049b5ff8000a2949ef24437",
+            "engine": "syrtis"
+        },
+        "decide.title": {
+            "hash": "d57433f0ae1b8924ed62c34c1b80160e",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "45b3c816cca576e0b2e0dafb4fb747ab",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "2b9923af90e67b348c7a2cfc34a9b358",
+            "engine": "syrtis"
+        },
+        "property.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "property.context": {
+            "hash": "b2e4eff5dc015880f5330fb79ec3594c",
+            "engine": "syrtis"
+        },
+        "property.first_seen": {
+            "hash": "4e3650e45af970ad55622aeb68efc45e",
+            "engine": "syrtis"
+        },
+        "property.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "property.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "property.note": {
+            "hash": "6d63133e3e517249ad7d6f0da3ada182",
+            "engine": "syrtis"
+        },
+        "property.occurrences": {
+            "hash": "5cf0291d83da1127631dacc960c3aafd",
+            "engine": "syrtis"
+        },
+        "property.reopenings": {
+            "hash": "7898a03d22c3256384f80151847eb1cb",
+            "engine": "syrtis"
+        },
+        "property.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "property.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "property.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "property.status_changed": {
+            "hash": "37baa51f9870dfad70f1ca054a23b89b",
+            "engine": "syrtis"
+        },
+        "property.status_changed_by": {
+            "hash": "7fe603e99ba564273e19c8f8c22fd44a",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.ar.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.bn.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.de.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.es.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.fa.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.fi.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.he.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.hi.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.id.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.it.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.ja.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.ko.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.nl.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.pl.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.pt_BR.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.ru.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.th.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.tr.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.ur.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.vi.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    },
+    "pages/monitoring/index.zh.yml": {
+        "column.code": {
+            "hash": "4db727b1f7912e23036a40cafa2b6efa",
+            "engine": "syrtis"
+        },
+        "column.last_seen": {
+            "hash": "509678463ba642b822bf7e5a2c846040",
+            "engine": "syrtis"
+        },
+        "column.message": {
+            "hash": "bedb24e7a7f817f1b9e820e40f5cef28",
+            "engine": "syrtis"
+        },
+        "column.severity": {
+            "hash": "5b327608526e89ddf4f3498a8c83dbde",
+            "engine": "syrtis"
+        },
+        "column.source": {
+            "hash": "815bb73590ae585ebf9303a12f9fd934",
+            "engine": "syrtis"
+        },
+        "column.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "empty": {
+            "hash": "1dd13e22f5bc261147d9ce906c27418a",
+            "engine": "syrtis"
+        },
+        "filter.active": {
+            "hash": "9a766caf9ce5ac671273773401bd30fc",
+            "engine": "syrtis"
+        },
+        "filter.all": {
+            "hash": "6b49902e77015caa6bb2f2adc175c3da",
+            "engine": "syrtis"
+        },
+        "filter.status": {
+            "hash": "44f076acbc58b9c0459c271bc90637b4",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.heartbeat": {
+            "hash": "57761fab61747bc6047a33f092c94005",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_failure": {
+            "hash": "22237742ddc38ae7563cd0151180b91b",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.last_success": {
+            "hash": "3bbb50de012eb86fbb746bc4f70a982f",
+            "engine": "syrtis"
+        },
+        "heartbeats.column.state": {
+            "hash": "f2664537b2881128d6bc4f3b39ec5ade",
+            "engine": "syrtis"
+        },
+        "heartbeats.every": {
+            "hash": "88b095745c69a9a1f38d2fefdfd8b102",
+            "engine": "syrtis"
+        },
+        "heartbeats.late": {
+            "hash": "8e329d0ef67b41a30e3031977304e815",
+            "engine": "syrtis"
+        },
+        "heartbeats.never": {
+            "hash": "09e6e3db3ba4d56ec00a9e24aa218aed",
+            "engine": "syrtis"
+        },
+        "heartbeats.on_time": {
+            "hash": "f5ed61cacaf81af2d43332df17ef1245",
+            "engine": "syrtis"
+        },
+        "heartbeats.title": {
+            "hash": "1b84e27cfce4a62d457ec747d4254637",
+            "engine": "syrtis"
+        },
+        "incidents": {
+            "hash": "8aa150b9d49c5b9c241e29357ff82e65",
+            "engine": "syrtis"
+        },
+        "occurrences": {
+            "hash": "24174ca7ad08e47e58d0232d577f691d",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "f93c75b201d7b6c50db09546847fe52a",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "092fec1a30568f86e340ae1fca1ffb03",
+            "engine": "syrtis"
+        }
+    }
+}

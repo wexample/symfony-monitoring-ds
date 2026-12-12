@@ -54,3 +54,612 @@ fr:
       state: État
       last_success: Dernier succès
       last_failure: Dernier échec
+
+zh:
+  page_title: 监督
+  page_icon: 'ph:bold/heartbeat'
+  incidents: 事件
+  empty: 没有事件。
+  filter:
+    status: 状态
+    active: 活跃
+    all: 全部
+  column:
+    last_seen: 最后一次看到
+    source: 来源
+    code: 代码
+    severity: 严重性
+    status: 状态
+    message: 消息
+  occurrences: ×%count%
+  heartbeats:
+    title: 计划任务
+    every: '每 %every%'
+    never: 从不
+    late: 迟到
+    on_time: 准时
+    column:
+      heartbeat: 任务
+      state: 状态
+      last_success: 最后成功
+      last_failure: 最后失败
+
+ar:
+  page_title: المراقبة
+  page_icon: 'ph:bold/heartbeat'
+  incidents: الحوادث
+  empty: 'لا توجد حوادث.'
+  filter:
+    status: الحالة
+    active: نشط
+    all: الجميع
+  column:
+    last_seen: 'آخر مشاهدة'
+    source: المصدر
+    code: الرمز
+    severity: الخطورة
+    status: الحالة
+    message: الرسالة
+  occurrences: ×%count%
+  heartbeats:
+    title: 'المهام المجدولة'
+    every: 'كل %every%'
+    never: أبداً
+    late: متأخر
+    on_time: 'في الوقت المحدد'
+    column:
+      heartbeat: المهمة
+      state: الحالة
+      last_success: 'آخر نجاح'
+      last_failure: 'آخر فشل'
+
+hi:
+  page_title: निरीक्षण
+  page_icon: 'ph:bold/heartbeat'
+  incidents: घटनाएँ
+  empty: 'कोई घटना नहीं।'
+  filter:
+    status: स्थिति
+    active: सक्रिय
+    all: सभी
+  column:
+    last_seen: 'अंतिम बार देखा गया'
+    source: स्रोत
+    code: कोड
+    severity: गंभीरता
+    status: स्थिति
+    message: संदेश
+  occurrences: ×%count%
+  heartbeats:
+    title: 'निर्धारित कार्य'
+    every: 'हर %every%'
+    never: 'कभी नहीं'
+    late: 'देरी से'
+    on_time: 'समय पर'
+    column:
+      heartbeat: कार्य
+      state: स्थिति
+      last_success: 'अंतिम सफलता'
+      last_failure: 'अंतिम विफलता'
+
+he:
+  page_title: פיקוח
+  page_icon: 'ph:bold/heartbeat'
+  incidents: תקריות
+  empty: 'אין תקריות.'
+  filter:
+    status: סטטוס
+    active: פעילים
+    all: כולם
+  column:
+    last_seen: 'נראה לאחרונה'
+    source: מקור
+    code: קוד
+    severity: חומרה
+    status: סטטוס
+    message: הודעה
+  occurrences: ×%count%
+  heartbeats:
+    title: 'משימות מתוכננות'
+    every: 'כל %every%'
+    never: 'לעולם לא'
+    late: מאוחר
+    on_time: בזמן
+    column:
+      heartbeat: משימה
+      state: מצב
+      last_success: 'הצלחה אחרונה'
+      last_failure: 'כישלון אחרון'
+
+fa:
+  page_title: نظارت
+  page_icon: 'ph:bold/heartbeat'
+  incidents: رخدادها
+  empty: 'هیچ رخدادی وجود ندارد.'
+  filter:
+    status: وضعیت
+    active: فعال
+    all: همه
+  column:
+    last_seen: 'آخرین بار مشاهده شده'
+    source: منبع
+    code: کد
+    severity: شدت
+    status: وضعیت
+    message: پیام
+  occurrences: ×%count%
+  heartbeats:
+    title: 'وظایف برنامه‌ریزی‌شده'
+    every: 'هر %every%'
+    never: هرگز
+    late: دیر
+    on_time: به‌موقع
+    column:
+      heartbeat: وظیفه
+      state: وضعیت
+      last_success: 'آخرین موفقیت'
+      last_failure: 'آخرین شکست'
+
+ur:
+  page_title: نگرانی
+  page_icon: 'ph:bold/heartbeat'
+  incidents: واقعات
+  empty: 'کوئی واقعہ نہیں۔'
+  filter:
+    status: حیثیت
+    active: فعال
+    all: سب
+  column:
+    last_seen: 'آخری بار دیکھا گیا'
+    source: ذریعہ
+    code: کوڈ
+    severity: شدت
+    status: حیثیت
+    message: پیغام
+  occurrences: ×%count%
+  heartbeats:
+    title: 'منصوبہ بند کام'
+    every: 'ہر %every%'
+    never: 'کبھی نہیں'
+    late: 'وقت سے لیٹ'
+    on_time: 'وقت پر'
+    column:
+      heartbeat: کام
+      state: حالت
+      last_success: 'آخری کامیابی'
+      last_failure: 'آخری ناکامی'
+
+ja:
+  page_title: 監視
+  page_icon: 'ph:bold/heartbeat'
+  incidents: インシデント
+  empty: インシデントはありません。
+  filter:
+    status: ステータス
+    active: アクティブ
+    all: すべて
+  column:
+    last_seen: 最終確認日時
+    source: ソース
+    code: コード
+    severity: 重大度
+    status: ステータス
+    message: メッセージ
+  occurrences: ×%count%
+  heartbeats:
+    title: スケジュールされたタスク
+    every: '%every%ごと'
+    never: 決して
+    late: 遅延
+    on_time: 時間通り
+    column:
+      heartbeat: タスク
+      state: 状態
+      last_success: 最終成功
+      last_failure: 最終失敗
+
+ko:
+  page_title: 감시
+  page_icon: 'ph:bold/heartbeat'
+  incidents: 사고
+  empty: '사고 없음.'
+  filter:
+    status: 상태
+    active: 활성
+    all: 모두
+  column:
+    last_seen: '마지막 본 시간'
+    source: 출처
+    code: 코드
+    severity: 심각도
+    status: 상태
+    message: 메시지
+  occurrences: ×%count%
+  heartbeats:
+    title: '예약된 작업'
+    every: '매 %every%'
+    never: 전혀
+    late: 지각
+    on_time: 정시
+    column:
+      heartbeat: 작업
+      state: 상태
+      last_success: '마지막 성공'
+      last_failure: '마지막 실패'
+
+bn:
+  page_title: সুপারভিশন
+  page_icon: 'ph:bold/heartbeat'
+  incidents: ঘটনা
+  empty: 'কোনও ঘটনা নেই।'
+  filter:
+    status: স্থিতি
+    active: সক্রিয়
+    all: সব
+  column:
+    last_seen: 'শেষবার দেখা হয়েছে'
+    source: উৎস
+    code: কোড
+    severity: গম্ভীরতা
+    status: স্থিতি
+    message: বার্তা
+  occurrences: ×%count%
+  heartbeats:
+    title: 'নির্ধারিত কাজগুলি'
+    every: 'প্রতি %every%'
+    never: 'কখনও নয়'
+    late: বিলম্বিত
+    on_time: সময়ে
+    column:
+      heartbeat: কাজ
+      state: অবস্থা
+      last_success: 'শেষ সফলতা'
+      last_failure: 'শেষ ব্যর্থতা'
+
+th:
+  page_title: การเฝ้าติดตาม
+  page_icon: 'ph:bold/heartbeat'
+  incidents: เหตุการณ์
+  empty: ไม่มีเหตุการณ์ใดๆ
+  filter:
+    status: สถานะ
+    active: กำลังทำงาน
+    all: ทั้งหมด
+  column:
+    last_seen: ดูครั้งสุดท้าย
+    source: แหล่งที่มา
+    code: รหัส
+    severity: ความรุนแรง
+    status: สถานะ
+    message: ข้อความ
+  occurrences: ×%count%
+  heartbeats:
+    title: งานที่ตั้งเวลาไว้
+    every: 'ทุกๆ %every%'
+    never: ไม่เคย
+    late: ล่าช้า
+    on_time: ตรงเวลา
+    column:
+      heartbeat: งาน
+      state: สถานะ
+      last_success: ความสำเร็จครั้งสุดท้าย
+      last_failure: ความล้มเหลวครั้งสุดท้าย
+
+de:
+  page_title: Überwachung
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Vorfälle
+  empty: 'Keine Vorfälle.'
+  filter:
+    status: Status
+    active: Aktiv
+    all: Alle
+  column:
+    last_seen: 'Zuletzt gesehen am'
+    source: Quelle
+    code: Code
+    severity: Schweregrad
+    status: Status
+    message: Nachricht
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Geplante Aufgaben'
+    every: 'alle %every%'
+    never: Nie
+    late: Verspätet
+    on_time: Pünktlich
+    column:
+      heartbeat: Aufgabe
+      state: Status
+      last_success: 'Letzter Erfolg'
+      last_failure: 'Letzter Fehler'
+
+fi:
+  page_title: Valvonta
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Tapahtumat
+  empty: 'Ei tapahtumia.'
+  filter:
+    status: Tila
+    active: Aktiiviset
+    all: Kaikki
+  column:
+    last_seen: 'Viimeksi nähty'
+    source: Lähde
+    code: Koodi
+    severity: Vakavuus
+    status: Tila
+    message: Viesti
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Suunnitellut tehtävät'
+    every: 'joka %every%'
+    never: 'Ei koskaan'
+    late: Myöhässä
+    on_time: Ajallaan
+    column:
+      heartbeat: Tehtävä
+      state: Tila
+      last_success: 'Viimeisin onnistuminen'
+      last_failure: 'Viimeisin epäonnistuminen'
+
+ru:
+  page_title: Наблюдение
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Инциденты
+  empty: 'Нет инцидентов.'
+  filter:
+    status: Статус
+    active: Активные
+    all: Все
+  column:
+    last_seen: 'Последний раз видно'
+    source: Источник
+    code: Код
+    severity: Серьезность
+    status: Статус
+    message: Сообщение
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Запланированные задачи'
+    every: 'каждые %every%'
+    never: Никогда
+    late: Запоздал
+    on_time: Вовремя
+    column:
+      heartbeat: Задача
+      state: Состояние
+      last_success: 'Последний успех'
+      last_failure: 'Последний сбой'
+
+pl:
+  page_title: Nadzór
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Incydenty
+  empty: 'Brak incydentów.'
+  filter:
+    status: Status
+    active: Aktywne
+    all: Wszystkie
+  column:
+    last_seen: 'Ostatnio widziano'
+    source: Źródło
+    code: Kod
+    severity: Poważność
+    status: Status
+    message: Wiadomość
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Zadania zaplanowane'
+    every: 'co %every%'
+    never: Nigdy
+    late: Spóźnione
+    on_time: 'Na czas'
+    column:
+      heartbeat: Zadanie
+      state: Stan
+      last_success: 'Ostatni sukces'
+      last_failure: 'Ostatnia niepowodzenie'
+
+es:
+  page_title: Supervisión
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Incidentes
+  empty: 'No hay incidentes.'
+  filter:
+    status: Estado
+    active: Activos
+    all: Todos
+  column:
+    last_seen: 'Visto por última vez'
+    source: Fuente
+    code: Código
+    severity: Gravedad
+    status: Estado
+    message: Mensaje
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Tareas programadas'
+    every: 'cada %every%'
+    never: Nunca
+    late: Tarde
+    on_time: 'A tiempo'
+    column:
+      heartbeat: Tarea
+      state: Estado
+      last_success: 'Último éxito'
+      last_failure: 'Último fallo'
+
+it:
+  page_title: Supervisione
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Incidenti
+  empty: 'Nessun incidente.'
+  filter:
+    status: Stato
+    active: Attivi
+    all: Tutti
+  column:
+    last_seen: "Visto l'ultima volta"
+    source: Fonte
+    code: Codice
+    severity: Gravità
+    status: Stato
+    message: Messaggio
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Attività programmate'
+    every: 'ogni %every%'
+    never: Mai
+    late: 'In ritardo'
+    on_time: 'In tempo'
+    column:
+      heartbeat: Attività
+      state: Stato
+      last_success: 'Ultimo successo'
+      last_failure: 'Ultimo fallimento'
+
+pt_BR:
+  page_title: Supervisão
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Incidentes
+  empty: 'Nenhum incidente.'
+  filter:
+    status: Status
+    active: Ativos
+    all: Todos
+  column:
+    last_seen: 'Visto por último'
+    source: Fonte
+    code: Código
+    severity: Gravidade
+    status: Status
+    message: Mensagem
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Tarefas agendadas'
+    every: 'a cada %every%'
+    never: Nunca
+    late: Atrasado
+    on_time: 'No horário'
+    column:
+      heartbeat: Tarefa
+      state: Estado
+      last_success: 'Último sucesso'
+      last_failure: 'Última falha'
+
+tr:
+  page_title: Gözetim
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Olaylar
+  empty: 'Hiçbir olay yok.'
+  filter:
+    status: Durum
+    active: Aktif
+    all: Hepsi
+  column:
+    last_seen: 'Son görüldüğü tarih'
+    source: Kaynak
+    code: Kod
+    severity: 'Önem derecesi'
+    status: Durum
+    message: Mesaj
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Planlı görevler'
+    every: 'her %every%'
+    never: Asla
+    late: Gecikmiş
+    on_time: Zamanında
+    column:
+      heartbeat: Görev
+      state: Durum
+      last_success: 'Son başarı'
+      last_failure: 'Son başarısızlık'
+
+vi:
+  page_title: 'Giám sát'
+  page_icon: 'ph:bold/heartbeat'
+  incidents: 'Sự cố'
+  empty: 'Không có sự cố nào.'
+  filter:
+    status: 'Trạng thái'
+    active: 'Đang hoạt động'
+    all: 'Tất cả'
+  column:
+    last_seen: 'Lần cuối được thấy'
+    source: Nguồn
+    code: Mã
+    severity: 'Mức độ nghiêm trọng'
+    status: 'Trạng thái'
+    message: 'Tin nhắn'
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Công việc đã lên lịch'
+    every: 'mỗi %every%'
+    never: 'Không bao giờ'
+    late: Trễ
+    on_time: 'Đúng giờ'
+    column:
+      heartbeat: 'Công việc'
+      state: 'Trạng thái'
+      last_success: 'Lần thành công cuối'
+      last_failure: 'Lần thất bại cuối'
+
+id:
+  page_title: Supervisi
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Insiden
+  empty: 'Tidak ada insiden.'
+  filter:
+    status: Status
+    active: Aktif
+    all: Semua
+  column:
+    last_seen: 'Terakhir dilihat'
+    source: Sumber
+    code: Kode
+    severity: 'Tingkat Keparahan'
+    status: Status
+    message: Pesan
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Tugas Terjadwal'
+    every: 'setiap %every%'
+    never: 'Tidak pernah'
+    late: Terlambat
+    on_time: 'Tepat waktu'
+    column:
+      heartbeat: Tugas
+      state: Status
+      last_success: 'Keberhasilan Terakhir'
+      last_failure: 'Kegagalan Terakhir'
+
+nl:
+  page_title: Toezicht
+  page_icon: 'ph:bold/heartbeat'
+  incidents: Incidenten
+  empty: 'Geen incidenten.'
+  filter:
+    status: Status
+    active: Actief
+    all: Alle
+  column:
+    last_seen: 'Laatst gezien op'
+    source: Bron
+    code: Code
+    severity: Ernst
+    status: Status
+    message: Bericht
+  occurrences: ×%count%
+  heartbeats:
+    title: 'Geplande taken'
+    every: 'elke %every%'
+    never: Nooit
+    late: 'Te laat'
+    on_time: 'Op tijd'
+    column:
+      heartbeat: Taak
+      state: Status
+      last_success: 'Laatste succes'
+      last_failure: 'Laatste mislukking'

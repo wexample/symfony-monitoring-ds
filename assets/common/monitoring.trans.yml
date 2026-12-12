@@ -24,3 +24,297 @@ fr:
   source:
     remote: Source distante
     heartbeat: Tâche planifiée
+
+zh:
+  status:
+    open: 开放
+    acknowledged: 已确认
+    resolved: 已解决
+    ignored: 已忽略
+  severity:
+    info: 信息
+    warning: 警告
+    error: 错误
+  source:
+    remote: 远程源
+    heartbeat: 计划任务
+
+ar:
+  status:
+    open: مفتوح
+    acknowledged: 'تم الإقرار'
+    resolved: 'تم الحل'
+    ignored: 'تم تجاهله'
+  severity:
+    info: معلومات
+    warning: تحذير
+    error: خطأ
+  source:
+    remote: 'مصدر بعيد'
+    heartbeat: 'مهمة مجدولة'
+
+hi:
+  status:
+    open: खुला
+    acknowledged: स्वीकृत
+    resolved: 'हल किया गया'
+    ignored: 'अनदेखा किया गया'
+  severity:
+    info: सूचना
+    warning: चेतावनी
+    error: त्रुटि
+  source:
+    remote: 'दूरस्थ स्रोत'
+    heartbeat: 'निर्धारित कार्य'
+
+he:
+  status:
+    open: פתוח
+    acknowledged: 'נלקח בחשבון'
+    resolved: נפתר
+    ignored: הוזנח
+  severity:
+    info: מידע
+    warning: אזהרה
+    error: שגיאה
+  source:
+    remote: 'מקור מרוחק'
+    heartbeat: 'משימה מתוכננת'
+
+fa:
+  status:
+    open: باز
+    acknowledged: 'تأیید شده'
+    resolved: 'حل شده'
+    ignored: 'نادیده گرفته شده'
+  severity:
+    info: اطلاعات
+    warning: هشدار
+    error: خطا
+  source:
+    remote: 'منبع از راه دور'
+    heartbeat: 'وظیفه زمانبندی شده'
+
+ur:
+  status:
+    open: کھلا
+    acknowledged: 'موصول ہو گیا'
+    resolved: 'حل ہو گیا'
+    ignored: 'نظر انداز کیا گیا'
+  severity:
+    info: معلومات
+    warning: خبردار
+    error: غلطی
+  source:
+    remote: 'دور دراز کا ماخذ'
+    heartbeat: 'شیڈول شدہ کام'
+
+ja:
+  status:
+    open: オープン
+    acknowledged: 承認済み
+    resolved: 解決済み
+    ignored: 無視された
+  severity:
+    info: 情報
+    warning: 警告
+    error: エラー
+  source:
+    remote: リモートソース
+    heartbeat: スケジュールされたタスク
+
+ko:
+  status:
+    open: 열림
+    acknowledged: 접수됨
+    resolved: 해결됨
+    ignored: 무시됨
+  severity:
+    info: 정보
+    warning: 경고
+    error: 오류
+  source:
+    remote: '원격 소스'
+    heartbeat: '예약된 작업'
+
+bn:
+  status:
+    open: খোলা
+    acknowledged: গৃহীত
+    resolved: 'সমাধান করা হয়েছে'
+    ignored: 'অগ্রাহ্য করা হয়েছে'
+  severity:
+    info: তথ্য
+    warning: সতর্কতা
+    error: ত্রুটি
+  source:
+    remote: 'দূরবর্তী উৎস'
+    heartbeat: 'নিয়মিত কাজ'
+
+th:
+  status:
+    open: เปิด
+    acknowledged: ได้รับทราบ
+    resolved: แก้ไขแล้ว
+    ignored: ถูกละเลย
+  severity:
+    info: ข้อมูล
+    warning: คำเตือน
+    error: ข้อผิดพลาด
+  source:
+    remote: แหล่งข้อมูลจากระยะไกล
+    heartbeat: งานตามกำหนดการ
+
+de:
+  status:
+    open: Offen
+    acknowledged: Bestätigt
+    resolved: Gelöst
+    ignored: Ignoriert
+  severity:
+    info: Information
+    warning: Warnung
+    error: Fehler
+  source:
+    remote: 'Entfernte Quelle'
+    heartbeat: 'Geplante Aufgabe'
+
+fi:
+  status:
+    open: Auki
+    acknowledged: Vahvistettu
+    resolved: Ratkaistu
+    ignored: Ohitettu
+  severity:
+    info: Tietoa
+    warning: Varoitus
+    error: Virhe
+  source:
+    remote: Etäsource
+    heartbeat: 'Aikataulutettu tehtävä'
+
+ru:
+  status:
+    open: Открыто
+    acknowledged: 'Принято в работу'
+    resolved: Решено
+    ignored: Игнорируется
+  severity:
+    info: Информация
+    warning: Предупреждение
+    error: Ошибка
+  source:
+    remote: 'Удаленный источник'
+    heartbeat: 'Запланированная задача'
+
+pl:
+  status:
+    open: Otwarte
+    acknowledged: Potwierdzone
+    resolved: Rozwiązane
+    ignored: Ignorowane
+  severity:
+    info: Informacja
+    warning: Ostrzeżenie
+    error: Błąd
+  source:
+    remote: 'Źródło zdalne'
+    heartbeat: 'Zadanie zaplanowane'
+
+es:
+  status:
+    open: Abierto
+    acknowledged: Reconocido
+    resolved: Resuelto
+    ignored: Ignorado
+  severity:
+    info: Información
+    warning: Advertencia
+    error: Error
+  source:
+    remote: 'Fuente remota'
+    heartbeat: 'Tarea programada'
+
+it:
+  status:
+    open: Aperto
+    acknowledged: 'Preso in carico'
+    resolved: Risolto
+    ignored: Ignorato
+  severity:
+    info: Informazioni
+    warning: Avvertenza
+    error: Errore
+  source:
+    remote: 'Fonte remota'
+    heartbeat: 'Attività pianificata'
+
+pt_BR:
+  status:
+    open: Aberto
+    acknowledged: Reconhecido
+    resolved: Resolvido
+    ignored: Ignorado
+  severity:
+    info: Informação
+    warning: Aviso
+    error: Erro
+  source:
+    remote: 'Fonte remota'
+    heartbeat: 'Tarefa agendada'
+
+tr:
+  status:
+    open: Açık
+    acknowledged: Alındı
+    resolved: Çözüldü
+    ignored: 'Göz ardı edildi'
+  severity:
+    info: Bilgi
+    warning: Uyarı
+    error: Hata
+  source:
+    remote: 'Uzak kaynak'
+    heartbeat: 'Planlı görev'
+
+vi:
+  status:
+    open: Mở
+    acknowledged: 'Đã ghi nhận'
+    resolved: 'Đã giải quyết'
+    ignored: 'Bỏ qua'
+  severity:
+    info: 'Thông tin'
+    warning: 'Cảnh báo'
+    error: Lỗi
+  source:
+    remote: 'Nguồn từ xa'
+    heartbeat: 'Công việc định kỳ'
+
+id:
+  status:
+    open: Terbuka
+    acknowledged: Diterima
+    resolved: Diselesaikan
+    ignored: Diabaikan
+  severity:
+    info: Info
+    warning: Peringatan
+    error: Kesalahan
+  source:
+    remote: 'Sumber jarak jauh'
+    heartbeat: 'Tugas terjadwal'
+
+nl:
+  status:
+    open: Open
+    acknowledged: 'In behandeling'
+    resolved: Opgelost
+    ignored: Genegeerd
+  severity:
+    info: Informatie
+    warning: Waarschuwing
+    error: Fout
+  source:
+    remote: Afstandsbron
+    heartbeat: 'Geplande taak'
