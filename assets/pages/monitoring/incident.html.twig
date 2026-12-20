@@ -4,7 +4,8 @@
 {%- set page_show_title = true -%}
 
 {#- One incident: what it is, how often it happened, what was decided about it,
-    and the decisions left to take, each with a note. -#}
+    what other bundles know of what it is about — the requests of a remote that
+    failed meanwhile —, and the decisions left to take, each with a note. -#}
 {%- block page_body -%}
     {%- set by = incident.statusChangedBy -%}
     {%- set context -%}
@@ -34,6 +35,8 @@
             ]) }}
         </div>
     </section>
+
+    {{ page_sections(zone, zone_parameters) }}
 
     <section class="block block--card monitoring--decide" data-incident-id="{{ incident.id }}">
         <div class="block--body stack--vertical">

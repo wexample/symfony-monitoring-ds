@@ -1,0 +1,30 @@
+{#- A section for the page of what incidents are about — a remote: its
+    incidents, the last seen first, whatever became of them, each leading to
+    its page. In the words of the list of every incident. -#}
+{%- import '@WexampleSymfonyMonitoringDsBundle/partials/markers.html.twig' as markers -%}
+{%- set list = 'WexampleSymfonyMonitoringDsBundle.pages.monitoring.index::' -%}
+
+<h2>{{ (list ~ 'incidents') | trans }}</h2>
+
+{%- set rows = [] -%}
+{%- for incident in incidents -%}
+    {%- set code_cell -%}
+        {{ text_link(path('monitoring_incident_show', { id: incident.id }), incident.code) }}
+        {%- if incident.occurrences > 1 %} <span class="text-secondary">{{ (list ~ 'occurrences') | trans({ '%count%': incident.occurrences }) }}</span>{% endif -%}
+    {%- endset -%}
+    {%- set rows = rows | merge([{
+        last_seen: date_display(incident.lastSeenAt, 'date_time_short'),
+        code: code_cell,
+        severity: markers.severity(incident.severity),
+        status: markers.status(incident.status),
+        message: incident.message | e,
+    }]) -%}
+{%- endfor -%}
+
+{{ data_table([
+    { key: 'last_seen', label: (list ~ 'column.last_seen') | trans, cell: 'html', class: 'table--cell--nowrap' },
+    { key: 'code', label: (list ~ 'column.code') | trans, cell: 'html' },
+    { key: 'severity', label: (list ~ 'column.severity') | trans, cell: 'html', class: 'table--cell--nowrap' },
+    { key: 'status', label: (list ~ 'column.status') | trans, cell: 'html', class: 'table--cell--nowrap' },
+    { key: 'message', label: (list ~ 'column.message') | trans, cell: 'html', secondary: true },
+], rows, { empty_label: (list ~ 'empty') | trans, hover: true }) }}

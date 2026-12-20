@@ -9,6 +9,11 @@
       "Wexample\\SymfonyMonitoringDs\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "Wexample\\SymfonyMonitoringDs\\Tests\\": "tests/"
+    }
+  },
   "authors": [
     {
       "name": "weeger",
@@ -23,6 +28,14 @@
     "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-loader": ">=38.0.0",
     "wexample/symfony-monitoring": ">=3.0.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^13",
+    "wexample/symfony-remote-traffic-ds": ">=1.0.1",
+    "wexample/symfony-testing": ">=7.0.12"
+  },
+  "suggest": {
+    "wexample/symfony-remote-traffic-ds": "To read, in the page of an incident about a remote, what that remote was answered meanwhile — and its incidents in the page of its traffic."
   },
   "repositories": [
     {
