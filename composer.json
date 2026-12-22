@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-monitoring-ds",
   "description": "Design-system screens of symfony-monitoring: the incidents and their decisions, the heartbeats",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -24,7 +24,7 @@
     "php": ">=8.5",
     "symfony/validator": "^7.4 || ^8.0",
     "wexample/symfony-api": ">=27.0.0",
-    "wexample/symfony-design-system": ">=62.0.0",
+    "wexample/symfony-design-system": ">=63.0.0",
     "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-loader": ">=39.0.0",
     "wexample/symfony-monitoring": ">=4.0.0"
